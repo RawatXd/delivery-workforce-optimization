@@ -1,8 +1,12 @@
-﻿.venv/
+.venv/
 __pycache__/
 .ipynb_checkpoints/
+.pytest_cache/
 data/raw/
-data/processed/
 data/synthetic/
-models/*.pkl
+data/processed/*
+!data/processed/demand_forecasts_test.csv
+!data/processed/optimized_schedule.csv
+!data/processed/baseline_schedule.csv
+!data/processed/demand_features.csv
 .DS_Store
